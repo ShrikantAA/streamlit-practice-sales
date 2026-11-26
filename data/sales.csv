@@ -1,0 +1,11 @@
+order_id,order_date,region,category,revenue,quantity
+101,2026-01-05,West,Electronics,45000,1
+102,2026-01-08,South,Clothing,3500,2
+103,2026-01-12,West,Grocery,1800,5
+104,2026-01-15,North,Electronics,32000,1
+105,2026-02-02,South,Electronics,,1
+106,2026-02-06,West,Clothing,6200,3
+107,2026-02-14,North,Grocery,2400,4
+108,2026-02-20,South,Clothing,4800,2
+109,2026-03-01,West,Electronics,52000,2
+109,2026-03-01,West,Electronics,52000,2
